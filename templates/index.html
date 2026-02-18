@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Website TIK</title>
+    <style>
+        body { font-family: Arial; margin:0; }
+
+        .navbar {
+            background-color: #333;
+            overflow: hidden;
+        }
+
+        .navbar a {
+            float: left;
+            color: white;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+
+        .dropdown {
+            float: left;
+            overflow: hidden;
+        }
+
+        .dropdown .dropbtn {
+            color: white;
+            padding: 14px 16px;
+            background-color: inherit;
+            border: none;
+            cursor: pointer;
+        }
+
+        .navbar a:hover, .dropdown:hover .dropbtn {
+            background-color: #555;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #f9f9f9;
+            min-width: 160px;
+        }
+
+        .dropdown-content a {
+            color: black;
+            padding: 12px 16px;
+            display: block;
+            text-decoration: none;
+        }
+
+        .dropdown-content a:hover {
+            background-color: #ddd;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+        .content {
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="navbar">
+    <a href="/">Home</a>
+
+    <div class="dropdown">
+        <button class="dropbtn">Perangkat ▼</button>
+        <div class="dropdown-content">
+            <a href="/hardware">Perangkat Keras</a>
+            <a href="/software">Perangkat Lunak</a>
+        </div>
+    </div>
+
+    <div class="dropdown">
+        <button class="dropbtn">Data ▼</button>
+        <div class="dropdown-content">
+            <a href="/database">Database</a>
+        </div>
+    </div>
+
+    <a href="/jaringan">Jaringan</a>
+</div>
+
+<div class="content">
+    <h1>Selamat Datang di Website TIK</h1>
+    <p>Website ini membahas perangkat keras, perangkat lunak, database, dan jaringan.</p>
+</div>
+
+</body>
+</html>
